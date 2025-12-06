@@ -58,8 +58,9 @@ export const AirtableIntegration = ({ user, org, integrationParams, setIntegrati
     }
 
     useEffect(() => {
-        setIsConnected(integrationParams?.credentials ? true : false)
-    }, []);
+        // Check if credentials exist and match this integration type
+        setIsConnected(integrationParams?.credentials && integrationParams?.type === 'Airtable');
+    }, [integrationParams]);
 
     return (
         <>
