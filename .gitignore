@@ -1,0 +1,37 @@
+# Frontend dependencies
+frontend/node_modules/
+
+# Backend virtual environment
+backend/venv/
+backend/env/
+backend/.venv
+
+# Python cache
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Redis dump file
+dump.rdb
+*.rdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Build outputs
+frontend/build/
+frontend/dist/
+
+

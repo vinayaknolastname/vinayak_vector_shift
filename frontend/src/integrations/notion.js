@@ -59,8 +59,9 @@ export const NotionIntegration = ({ user, org, integrationParams, setIntegration
     }
 
     useEffect(() => {
-        setIsConnected(integrationParams?.credentials ? true : false)
-    }, []);
+        // Check if credentials exist and match this integration type
+        setIsConnected(integrationParams?.credentials && integrationParams?.type === 'Notion');
+    }, [integrationParams]);
 
     return (
         <>
